@@ -16,7 +16,7 @@ data for future customer churn analysis.
 ## Input Files
 - data-dictionary.csv
 - practice-data.csv
-- validation-template (1).csv
+- validation-template.csv
 
 All practice records are synthetic sample data.
 
