@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid record accepted and contract encoded once,True,PASS,Original first record tested; encoded contract sum = 1
+T02,Missing or empty input,Missing value detected,True,PASS,Monthly charge temporarily set to missing; missing value detected
+T03,Constraint violation,Invalid churn value rejected,True,PASS,Churn temporarily set to 2; binary constraint violation detected
