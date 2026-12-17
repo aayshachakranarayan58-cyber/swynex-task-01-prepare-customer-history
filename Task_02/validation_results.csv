@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid data accepted,True,PASS,All churn values are binary and required fields are present
+T02,Missing value,Missing value detected,True,PASS,Ticket value temporarily changed to missing
+T03,Invalid churn,Invalid churn value detected,True,PASS,Churn temporarily changed to 2
