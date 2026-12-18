@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid dataset accepted,True,PASS,"160 rows, 6 columns, no missing values, binary churn"
+T02,Missing or empty input,Missing value detected,True,PASS,Ticket value temporarily changed to missing
+T03,Constraint violation,Invalid churn value detected,True,PASS,Churn value temporarily changed to 2

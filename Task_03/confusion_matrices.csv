@@ -1,0 +1,3 @@
+model,true_negative,false_positive,false_negative,true_positive
+Majority Baseline,31,0,9,0
+Logistic Regression,31,0,9,0
