@@ -1,64 +1,77 @@
-# Swynex Technologies - Data Science Internship
 
-## Task 01: Prepare Customer History
+# Swynex Task 04: Model Limitations and Retention Recommendations
 
-### Objective
-To inspect, prepare and encode customer history data for future customer churn analysis.
+## Objective
+Document baseline model performance, identify limitations,
+and suggest customer retention experiments.
 
-### Tools Used
-- Python
-- Google Colab
-- Pandas
-- Scikit-learn
+## Dataset
+- 160 records
+- 6 columns
+- 8 unique customer IDs
+- Synthetic practice data
+- No missing values or duplicate rows in the original dataset
 
-### Input Files
-- data-dictionary.csv
-- practice-data.csv
-- validation-template.csv
+## Models Evaluated
+- Majority Baseline
+- Logistic Regression
 
-All practice records are synthetic sample data.
+## Key Results
+Both models achieved:
+- Accuracy: 77.5%
+- Precision: 0%
+- Recall: 0%
+- F1 Score: 0%
 
-### Steps Performed
-1. Loaded the datasets.
-2. Inspected columns and data types.
-3. Checked missing values and duplicate rows.
-4. Investigated repeated customer IDs.
-5. Checked data values and categories.
-6. Split data using GroupShuffleSplit.
-7. Encoded contract using OneHotEncoder.
-8. Verified encoded data.
-9. Performed three validation tests.
+Both models failed to identify churn customers.
 
-### Output Files
-- clean_customer_history.csv
-- train_data.csv
-- test_data.csv
+## Retention Findings
+- New customers (1-12 months): 34.29% churn.
+- Customers with 6 support tickets: 37.50% churn.
+- Quarterly contracts: 21.82% churn.
+
+These findings are observations, not proof of causation.
+
+## Recommended Experiments
+1. Improve onboarding for new customers.
+2. Provide proactive support to customers with repeated tickets.
+3. Test flexible renewal options for quarterly customers.
+
+## Validation
+Three validation cases were documented:
+- T01: Normal dataset.
+- T02: Missing value detection.
+- T03: Invalid churn value detection.
+
+## Workflow
+1. Load the original practice dataset.
+2. Inspect data quality and customer groups.
+3. Review baseline model evaluation results.
+4. Analyse churn by tenure, tickets and contract.
+5. Prepare retention recommendations.
+6. Document limitations and validation evidence.
+7. Save reports and output files.
+
+## Files
+- model_card.md
+- retention_memo.md
+- retention_recommendations.csv
+- churn_by_contract.csv
+- churn_by_tenure.csv
+- churn_by_tickets.csv
 - validation_results.csv
-- split_plan.md
-- Swynex_Task_01_Customer_History.ipynb
 
-### Assumptions
-- Churn is a binary target (0 or 1).
-- Contract contains Monthly, Annual and Quarterly.
-- Customer ID identifies the grouping unit and is not used as a predictive feature.
+## Limitations
+- Only 8 unique customer IDs.
+- Small test set with 2 customer groups.
+- Both models had zero churn recall.
+- Synthetic data only.
+- No real-world validation.
 
-### Limitations
-- Only eight unique customer IDs are present.
-- Testing contains only two customer groups.
-- No date column is available.
-- The numerical range checks are provisional.
+## Setup
+Python 3 with pandas, NumPy and scikit-learn.
+Run the notebook in Google Colab or Jupyter Notebook.
 
-### Setup
-Install the required libraries:
-
-```bash
-pip install pandas scikit-learn
-```
-
-Run the notebook in Google Colab.
-
-### Reproducibility
-The group split uses random_state=42. The encoder is fitted only on training data.
-
-### Data Safety
-The practice dataset contains synthetic data. No passwords or API keys are included.
+## Data Safety
+Only synthetic practice data is used.
+No real customer personal information or credentials are included.
