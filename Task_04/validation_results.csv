@@ -1,0 +1,4 @@
+Test Case,Input,Expected Result,Observed Result,Status
+T01,Normal dataset,Dataset should pass validation,Passed,PASS
+T02,Dataset with missing value,Missing value should be detected,Missing value detected,PASS
+T03,Dataset with invalid churn value,Invalid churn value should be detected,Invalid churn value detected,PASS

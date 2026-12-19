@@ -1,0 +1,4 @@
+Customer Group,Observed Finding,Recommended Experiment,Success Measure
+New customers (1-12 months),Highest tenure churn: 34.29%,Offer onboarding support and a 30-day follow-up.,Compare 90-day churn rates.
+Customers with 6 support tickets,Highest ticket-group churn: 37.50%,Provide proactive support and check unresolved issues.,Compare repeat complaints and churn rates.
+Quarterly contract customers,Highest contract churn: 21.82%,Test flexible renewal options and customer feedback calls.,Compare renewal rates between test and control groups.
